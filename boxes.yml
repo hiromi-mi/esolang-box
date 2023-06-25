@@ -750,6 +750,9 @@ ubuntu-base:
   csound:
     _name: Csound
     _link: https://csound.com/
+  prolog:
+    _name: SWI-Prolog
+    _link: https://www.swi-prolog.org/
 brainfuck-bfi:
   _name: Brainfuck (BFI)
   _link: http://esoteric.sange.fi/brainfuck/impl/interp/BFI.c

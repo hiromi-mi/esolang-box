@@ -1,0 +1,7 @@
+#!/bin/sh
+
+ln -s "$1" /tmp/program.pl
+cd /tmp/
+swipl program.pl
+
+rm -f program.*
